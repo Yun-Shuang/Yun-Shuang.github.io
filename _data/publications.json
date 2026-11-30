@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source": "OpenAlex",
   "scholar_id": "CY_RlkAAAAAJ",
   "openalex_id": "A5001128668",
   "profile": {
     "name": "Yun-Shuang Fan",
     "affiliation": "University of Electronic Science and Technology of China",
-    "citedby": 982,
+    "citedby": 984,
     "hindex": 17,
-    "i10index": 23
+    "i10index": 22
   },
   "publications": [
     {
@@ -112,7 +112,7 @@
       "authors": "Yun-Shuang Fan, Yong Xu, Şeyma Bayrak, James M. Shine, Bin Wan, Haoru Li, Liang Li, Siqi Yang, et al.",
       "venue": "Schizophrenia Bulletin",
       "year": 2023,
-      "citations": 20,
+      "citations": 21,
       "link": "https://doi.org/10.1093/schbul/sbad048"
     },
     {
@@ -160,7 +160,7 @@
       "authors": "Jing Guo, Zhouyu Jiang, Bharat B. Biswal, Bo Zhou, Dongjing Xie, Qing Chun Gao, Wei Sheng, Hui Chen, et al.",
       "venue": "Movement Disorders",
       "year": 2022,
-      "citations": 10,
+      "citations": 11,
       "link": "https://doi.org/10.1002/mds.29029"
     },
     {
@@ -168,7 +168,7 @@
       "authors": "Yun-Shuang Fan, Yong Xu, Qiang Li, Yuyan Chen, Xiaonan Guo, Siqi Yang, Jing Guo, Wei Sheng, et al.",
       "venue": "Cerebral Cortex",
       "year": 2022,
-      "citations": 10,
+      "citations": 9,
       "link": "https://doi.org/10.1093/cercor/bhac148"
     },
     {
@@ -200,7 +200,7 @@
       "authors": "Siqi Yang, Yao Meng, Jiao Li, Bing Li, Yun-Shuang Fan, Huafu Chen, Wei Liao",
       "venue": "NeuroImage",
       "year": 2020,
-      "citations": 93,
+      "citations": 87,
       "link": "https://doi.org/10.1016/j.neuroimage.2020.116960"
     },
     {
@@ -208,7 +208,7 @@
       "authors": "Shaoqiang Han, Qian Cui, Xiao Wang, Liang Li, Di Li, Zongling He, Xiaonan Guo, Yun-Shuang Fan, et al.",
       "venue": "Human Brain Mapping",
       "year": 2020,
-      "citations": 85,
+      "citations": 86,
       "link": "https://doi.org/10.1002/hbm.25017"
     },
     {
@@ -216,7 +216,7 @@
       "authors": "Yuyan Chen, Qian Cui, Yun-Shuang Fan, Xiaonan Guo, Qin Tang, Wei Sheng, Ting Lei, Di Li, et al.",
       "venue": "Neuropsychopharmacology",
       "year": 2020,
-      "citations": 62,
+      "citations": 63,
       "link": "https://doi.org/10.1038/s41386-020-0704-1"
     },
     {
@@ -240,7 +240,7 @@
       "authors": "Yun-Shuang Fan, Liang Li, Yue Peng, Haoru Li, Jing Guo, Meiling Li, Siqi Yang, Yao Meng, et al.",
       "venue": "Human Brain Mapping",
       "year": 2020,
-      "citations": 40,
+      "citations": 39,
       "link": "https://doi.org/10.1002/hbm.25307"
     },
     {
@@ -256,7 +256,7 @@
       "authors": "Yun-Shuang Fan, Siqi Yang, Zehan Li, Jiao Li, Xiaonan Guo, Shaoqiang Han, Jing Guo, Xujun Duan, et al.",
       "venue": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
       "year": 2020,
-      "citations": 3,
+      "citations": 4,
       "link": "https://doi.org/10.1016/j.pnpbp.2020.109860"
     },
     {
@@ -280,7 +280,7 @@
       "authors": "Shaoqiang Han, Xiao Wang, Zongling He, Wei Sheng, Qijun Zou, Liang Li, Yang Yang, Xiaonan Guo, et al.",
       "venue": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
       "year": 2019,
-      "citations": 48,
+      "citations": 49,
       "link": "https://doi.org/10.1016/j.pnpbp.2019.109665"
     },
     {
@@ -312,7 +312,7 @@
       "authors": "Wei Liao, Yun-Shuang Fan, Siqi Yang, Jiao Li, Xujun Duan, Qian Cui, Huafu Chen",
       "venue": "Schizophrenia Bulletin",
       "year": 2018,
-      "citations": 54,
+      "citations": 55,
       "link": "https://doi.org/10.1093/schbul/sby184"
     },
     {
@@ -320,7 +320,7 @@
       "authors": "Wei Liao, Siqi Yang, Jiao Li, Yun-Shuang Fan, Xujun Duan, Qian Cui, Huafu Chen",
       "venue": "Brain Imaging and Behavior",
       "year": 2018,
-      "citations": 14,
+      "citations": 15,
       "link": "https://doi.org/10.1007/s11682-018-0001-3"
     },
     {
