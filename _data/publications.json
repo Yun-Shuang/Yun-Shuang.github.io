@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source": "OpenAlex",
   "scholar_id": "CY_RlkAAAAAJ",
   "openalex_id": "A5001128668",
   "profile": {
     "name": "Yun-Shuang Fan",
     "affiliation": "University of Electronic Science and Technology of China",
-    "citedby": 984,
+    "citedby": 992,
     "hindex": 17,
     "i10index": 22
   },
@@ -160,7 +160,7 @@
       "authors": "Jing Guo, Zhouyu Jiang, Bharat B. Biswal, Bo Zhou, Dongjing Xie, Qing Chun Gao, Wei Sheng, Hui Chen, et al.",
       "venue": "Movement Disorders",
       "year": 2022,
-      "citations": 11,
+      "citations": 12,
       "link": "https://doi.org/10.1002/mds.29029"
     },
     {
@@ -176,7 +176,7 @@
       "authors": "Siqi Yang, Konrad Wagstyl, Yao Meng, Xiaopeng Zhao, Jiao Li, Peng Zhong, Bing Li, Yun-Shuang Fan, et al.",
       "venue": "Cell Reports",
       "year": 2021,
-      "citations": 73,
+      "citations": 75,
       "link": "https://doi.org/10.1016/j.celrep.2021.109582"
     },
     {
@@ -200,7 +200,7 @@
       "authors": "Siqi Yang, Yao Meng, Jiao Li, Bing Li, Yun-Shuang Fan, Huafu Chen, Wei Liao",
       "venue": "NeuroImage",
       "year": 2020,
-      "citations": 87,
+      "citations": 88,
       "link": "https://doi.org/10.1016/j.neuroimage.2020.116960"
     },
     {
@@ -240,7 +240,7 @@
       "authors": "Yun-Shuang Fan, Liang Li, Yue Peng, Haoru Li, Jing Guo, Meiling Li, Siqi Yang, Yao Meng, et al.",
       "venue": "Human Brain Mapping",
       "year": 2020,
-      "citations": 39,
+      "citations": 40,
       "link": "https://doi.org/10.1002/hbm.25307"
     },
     {
@@ -272,7 +272,7 @@
       "authors": "Xiaonan Guo, Xujun Duan, Heng Chen, Changchun He, Jinming Xiao, Yun-Shuang Fan, Yun-Shuang Fan, Jing Guo, et al.",
       "venue": "Human Brain Mapping",
       "year": 2019,
-      "citations": 96,
+      "citations": 98,
       "link": "https://doi.org/10.1002/hbm.24812"
     },
     {
@@ -284,12 +284,12 @@
       "link": "https://doi.org/10.1016/j.pnpbp.2019.109665"
     },
     {
-      "title": "Impaired Interactions Among White-Matter Functional Networks in Antipsychotic-Naive First-Episode Schizophrenia",
+      "title": "Impaired interactions among white‐matter functional networks in antipsychotic‐naive first‐episode schizophrenia",
       "authors": "Yun-Shuang Fan, Zehan Li, Xujun Duan, Jinming Xiao, Xiaonan Guo, Shaoqiang Han, Jing Guo, Siqi Yang, et al.",
       "venue": "Human Brain Mapping",
       "year": 2019,
-      "citations": 48,
-      "link": "https://doi.org/10.2139/ssrn.3391378"
+      "citations": 49,
+      "link": "https://doi.org/10.1002/hbm.24801"
     },
     {
       "title": "Temporal dynamic changes of intrinsic brain activity in schizophrenia with cigarette smoking",
