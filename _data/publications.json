@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "source": "OpenAlex",
   "scholar_id": "CY_RlkAAAAAJ",
   "openalex_id": "A5001128668",
   "profile": {
     "name": "Yun-Shuang Fan",
     "affiliation": "University of Electronic Science and Technology of China",
-    "citedby": 963,
+    "citedby": 970,
     "hindex": 16,
     "i10index": 22
   },
   "publications": [
+    {
+      "title": "FL-SDGIN: A federated graph learning approach for schizophrenia diagnosis integrating static and dynamic brain functional networks",
+      "authors": "Mi Yang, Jialong Huang, Liju Liu, Chunchen Yi, Jinxing Chen, Yun-Shuang Fan",
+      "venue": "Schizophrenia Research",
+      "year": 2026,
+      "citations": 1,
+      "link": "https://doi.org/10.1016/j.schres.2026.06.026"
+    },
     {
       "title": "Differentiated Motor Cognition Process in Self-initiated and visual-guided Movements Revealed by Effective Connectivity Network",
       "authors": "Yushan Zhao, Tengyue Wang, Lan Shuai, Fengmei Lu, Yun-Shuang Fan, Suhui Jin, Qing Chun Gao",
@@ -18,14 +26,6 @@
       "year": 2026,
       "citations": 0,
       "link": "https://doi.org/10.1093/psyrad/kkag038"
-    },
-    {
-      "title": "FL-SDGIN: A federated graph learning approach for schizophrenia diagnosis integrating static and dynamic brain functional networks",
-      "authors": "Mi Yang, Jialong Huang, Liju Liu, Chunchen Yi, Jinxing Chen, Yun-Shuang Fan",
-      "venue": "Schizophrenia Research",
-      "year": 2026,
-      "citations": 0,
-      "link": "https://doi.org/10.1016/j.schres.2026.06.026"
     },
     {
       "title": "Individual Brain Structure Deviations and its Gene Expression Signatures in Early-Onset Schizophrenia",
@@ -136,7 +136,7 @@
       "authors": "Jing Guo, Zhouyu Jiang, Xinyuan Liu, Haoru Li, Bharat B. Biswal, Bo Zhou, Wei Sheng, Qing Chun Gao, et al.",
       "venue": "Human Brain Mapping",
       "year": 2022,
-      "citations": 24,
+      "citations": 25,
       "link": "https://doi.org/10.1002/hbm.26113"
     },
     {
@@ -144,7 +144,7 @@
       "authors": "Qiang Li, Sha Liu, Xiaohua Cao, Zexuan Li, Yun-Shuang Fan, Yanfang Wang, Jiaojian Wang, Yong Ji Xu",
       "venue": "Brain Imaging and Behavior",
       "year": 2022,
-      "citations": 15,
+      "citations": 16,
       "link": "https://doi.org/10.1007/s11682-021-00608-3"
     },
     {
@@ -176,7 +176,7 @@
       "authors": "Siqi Yang, Konrad Wagstyl, Yao Meng, Xiaopeng Zhao, Jiao Li, Peng Zhong, Bing Li, Yun-Shuang Fan, et al.",
       "venue": "Cell Reports",
       "year": 2021,
-      "citations": 76,
+      "citations": 77,
       "link": "https://doi.org/10.1016/j.celrep.2021.109582"
     },
     {
@@ -200,7 +200,7 @@
       "authors": "Siqi Yang, Yao Meng, Jiao Li, Bing Li, Yun-Shuang Fan, Huafu Chen, Wei Liao",
       "venue": "NeuroImage",
       "year": 2020,
-      "citations": 86,
+      "citations": 87,
       "link": "https://doi.org/10.1016/j.neuroimage.2020.116960"
     },
     {
@@ -248,7 +248,7 @@
       "authors": "Shaoqiang Han, Qian Cui, Xiao Wang, Yuyan Chen, Di Li, Liang Li, Xiaonan Guo, Yun-Shuang Fan, et al.",
       "venue": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
       "year": 2020,
-      "citations": 32,
+      "citations": 33,
       "link": "https://doi.org/10.1016/j.pnpbp.2020.109865"
     },
     {
@@ -272,7 +272,7 @@
       "authors": "Xiaonan Guo, Xujun Duan, Heng Chen, Changchun He, Jinming Xiao, Yun-Shuang Fan, Yun-Shuang Fan, Jing Guo, et al.",
       "venue": "Human Brain Mapping",
       "year": 2019,
-      "citations": 91,
+      "citations": 92,
       "link": "https://doi.org/10.1002/hbm.24812"
     },
     {
